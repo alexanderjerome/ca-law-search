@@ -1,0 +1,14 @@
+{
+  "name": "test-query",
+  "output": "test-query.md",
+  "format": "md",
+  "queries": [
+    "CIV:789.3",
+    "CIV:1940",
+    "CIV:1940.2",
+    "CIV:1946",
+    "CIV:1946.1",
+    "CCP:1159-1162",
+    "PEN:602"
+  ]
+}
